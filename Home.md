@@ -10,7 +10,7 @@ The training explores each topic through the lens of a real-world example applic
 
 **Contact For More Details:**
 
-URL: [Click Here...](https://mindmajix.com/cyber-security-training)
+URL: https://mindmajix.com/cyber-security-training
 
 244 5th Ave Suite 1222 New York NY 10001 
 United States (US).
